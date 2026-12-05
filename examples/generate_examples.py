@@ -69,3 +69,5 @@ finally:
     gbm.yf.download = original_download
 
 print("Generated actual GBM_v3 NVDA example plots.")
+
+# Triggered from repository maintenance to refresh the published examples.
