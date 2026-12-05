@@ -66,13 +66,7 @@ When Merton jumps are enabled, a Poisson jump process is added to the standard G
 
 IV. Example Results
 
-The following examples use NVIDIA (`NVDA`).
-
-### Simulation Settings
-
-The example simulations use a 30-day future horizon, 1,000 simulations, daily drift, and daily simulation steps.
-
-![NVDA simulation settings](examples/nvda_simulation_settings.png)
+The following examples use NVIDIA (`NVDA`) with a 30-day future horizon, 1,000 simulations, daily drift, daily simulation steps, and no inflation adjustment.
 
 ### Standard GBM
 
@@ -112,31 +106,4 @@ The displayed interval can be changed from the interface and the chart can be re
 
 VI. Summary
 
-The three versions show the progression of the project from a basic GBM Monte Carlo simulation, to a Merton jump-diffusion model, and finally to an updated desktop application with improved modeling, adjustable simulation settings, and integrated historical market data.
-
-
-VII. Running the Program
-
-Required packages are listed in `requirements.txt`.
-
-Install them with:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the current version with:
-
-```bash
-python GBM_v3.py
-```
-
-The earlier versions can also be run directly:
-
-```bash
-python GBM_v1.py
-```
-
-```bash
-python GBM_v2.py
-```
+The three versions show the progression of the project from a basic GBM Monte Carlo simulation, to a Merton jump-diffusion model, and finally to an updated desktop application with improved modeling, adjustable simulation settings
