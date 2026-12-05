@@ -1,0 +1,1 @@
+# Example Plots\n\nNVIDIA (NVDA) is used as the sample stock.\n\n- `nvda_monte_carlo_paths.svg` — GBM with Merton jumps enabled\n- `nvda_gbm_only_paths.svg` — standard GBM with jumps disabled\n- `nvda_final_price_distribution.svg` — simulated final-price distribution\n
